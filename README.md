@@ -1,0 +1,7 @@
+Week 05 Text Operations Project
+
+I started with the 3 operations given in the starter code, and then added in a spanish to english translator operation as well. 
+I am doing this project the local route with the mistral-7b-instruct-v0.2.Q4_K_M model
+
+Setup Instructions:
+To run this Text Operations Toolkit, you must first have a local llama.cpp server running with a compatible GGUF language model. Install llama.cpp following its official instructions, then download a chat-tuned GGUF model such as mistral-7b-instruct-v0.2.Q4_K_M.gguf. Start the local server by opening a terminal and running: llama-server -m /path/to/mistral-7b-instruct-v0.2.Q4_K_M.gguf --port 8080 (replace the path with the location of your model file). Leave this terminal running, as it hosts the local LLM API. Next, in a separate terminal, navigate to the folder containing text_ops_nmahm3.py and the prompt template files (_summarize.txt, _classify.txt, _extract.txt). Install the required Python package with pip install openai. Then run the program with python text_ops_nmahm3.py. The toolkit will start an interactive menu where you can choose an operation (summarize, classify, extract, or translate (from spanish to english- I added this for fun last)), enter text, and view the formatted results. If you see connection errors, ensure the llama.cpp server is still running on port 8080 before launching the script.

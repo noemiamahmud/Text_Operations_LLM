@@ -1,0 +1,15 @@
+Translate the following information from the text below.
+
+Text to tranlate:
+{text}
+
+Instructions:
+- translate the text to English from Spanish 
+- only translate to English
+- do not add new information to the translated text
+
+Focus on:
+- Returning an exact translation of the text given. 
+
+
+JSON:
